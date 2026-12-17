@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quang-Vinh Tran · Mathematics</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#faf9f4;color:#152f33;font:16px/1.6 Arial,sans-serif;max-width:1170px;padding:0 5%}a{color:#006d68;text-underline-offset:5px}a:hover{color:#b34326}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:24px}header{padding:23px 0;border-bottom:1px solid #becbc6}header a{text-decoration:none;font-size:14px}header strong{font: bold 24px Georgia;letter-spacing:-1px}main{display:grid;grid-template-columns:55% 45%;align-items:center;padding:80px 0}svg{width:100%}small{font: bold 12px monospace;text-transform:uppercase;letter-spacing:1.6px;color:#a0442a}h1,h2,h3{font:normal  clamp(44px,5.6vw,78px)/1.12 Georgia;letter-spacing:-.05em;margin:15px 0}h2{font-size:35px;letter-spacing:-1px;margin:0}h3{font-size:22px;letter-spacing:-.35px;line-height:1.3;margin:4px 0 8px}p{max-width:51ch;margin:14px 0 24px}button,a{cursor:pointer}.cv{background:#115b57;color:white;display:inline-block;padding:10px 18px;border-radius:5px;text-decoration:none;margin-right:15px}.cv:hover{background:#923f25;color:white}section{border-top:1px solid #8da49e;display:grid;grid-template-columns:29% 71%;padding:38px 0}article,footer{font-size:14px;color:#465e60}article{padding:21px 0;border-bottom:1px solid #d5dcd5}article:first-child{padding-top:0}article:last-child{border:0}h3{color:#152f33}footer{padding:32px 0;border-top:1px solid #8da49e;flex-wrap:wrap}
+@media(max-width:850px){main,section{display:block;padding:36px 0}svg{display:block;max-width:430px;margin:25px auto 0}h2{margin-bottom:26px}nav{gap:13px;flex-wrap:wrap}header{gap:10px;flex-wrap:wrap}header a{font-size:13px}h1{font-size:clamp(36px,10vw,62px)}}
+</style>
+<header><strong>QVT<span style="color:#c05231">.</span></strong><nav><a href="#papers">Publications</a><a href="#talks">Talks</a><a href="#education">Education</a><a href="#teaching">Teaching</a></nav></header>
+<main><div><small>Mathematics · Le Havre, France</small>
+<h1>Quang-Vinh Tran</h1>
+<p>I’m a doctoral researcher in mathematics at Université Le Havre Normandie, supervised by Quentin Griette and Arnaud Ducrot.</p>
+<p>How do invasive species spread when they compete for the same resources? I study this question using reaction–diffusion equations, traveling waves and dynamical systems.</p>
+<a class="cv" href="CV.pdf">View CV ↗</a> <a href="mailto:quang-vinh.tran@univ-lehavre.fr">Email me ↗</a></div>
+<svg viewBox="0 0 470 370" role="img" aria-label="Illustration of traveling population fronts moving to the right over time"><g id="waves"></g><text x="235" y="357" text-anchor="middle" fill="#466767" font-family="monospace" font-size="13">Fig. 01  /  Traveling fronts</text></svg></main>
+<script>
+for(let j=0;j<=32;j++){
+let d='';
+for(let i=0;i<=150;i++){
+let x=i/150,y=1/(1+Math.exp(19*(x-.3-j*.012)));
+d+=(i?'L':'M')+(23+340*x+j*2.7).toFixed(1)+' '+(184+4.4*j-63*x-144*y).toFixed(1)}
+document.querySelector('#waves').insertAdjacentHTML('beforeend','<path d="'+d+'" stroke="'+(j===24?'#c45326':'#08746e')+'" stroke-width="'+(j===24?3:1.45)+'" opacity="'+(.32+.021*j)+'" fill="none"/>')}
+</script>
+<section id="papers"><h2>Publications<br>& manuscripts</h2><div>
+<article><small>2026 · Under revision</small><h3>Heteroclinic cycles and long-time behavior in a singularly perturbed three-species Lotka–Volterra system</h3>Arnaud Ducrot, Quentin Griette and Quang-Vinh Tran<br><i>Physica D: Nonlinear Phenomena</i> · <a href="https://arxiv.org/abs/2610.06908">arXiv ↗</a></article>
+<article><small>2026 · Under review</small><h3>Three species Lotka–Volterra system with one strong competitor: large parameter asymptotics</h3>Arnaud Ducrot, Quentin Griette and Quang-Vinh Tran<br><i>Nonlinear Analysis</i></article>
+<article><small>2024 · Published</small><h3>Weighted distribution approach for a class of nonlinear elliptic equations associated to Schrödinger-type operators</h3>Minh-Phuong Tran, Thanh-Nhan Nguyen, Quang-Vinh Tran and Phuoc-Nguyen Huynh<br><i>Monatshefte für Mathematik</i> 205, 325–349 · <a href="https://doi.org/10.1007/s00605-024-01962-2">DOI ↗</a></article>
+<article><small>2021 · Published</small><h3>A weighted approach for Caccioppoli inequality for solutions to p-Laplace equations</h3>Quang-Vinh Tran<br><i>Ho Chi Minh City University of Education Journal of Science</i> 18(9), 1603–1619 · <a href="https://doi.org/10.54607/hcmue.js.18.9.3130(2021)">DOI ↗</a></article></div></section>
+<section id="talks"><h2>Selected talks</h2><div>
+<article><small>November 2026</small><h3>Three-species Lotka–Volterra system with one strong competitor: large parameter asymptotics</h3>GT BioMaths Normand · Université Le Havre Normandie</article>
+<article><small>June 2026</small><h3>Long-time behaviour of a three-species Lotka–Volterra competition system</h3>Journée de rencontres EDP et applications · Université Le Havre Normandie</article></div></section>
+<section id="education"><h2>Education</h2><div>
+<article><small>2024–present · Expected 2027</small><h3>PhD in Mathematics</h3>Université Le Havre Normandie, France<br><i lang="fr">Systèmes complexes et dynamiques de propagation spatiale des espèces invasives</i></article>
+<article><small>2023–2024</small><h3>MSc in Mathematics</h3>Université Sorbonne Paris Nord, France<br>At CMAP, École Polytechnique, I studied propagation fronts in populations structured by age and phenotypic trait with Gaël Raoul and Hoang-Hung Vo.</article>
+<article><small>2019–2023</small><h3>BSc in Mathematics</h3>Ho Chi Minh City University of Education, Vietnam<br>My thesis with Thanh-Nhan Nguyen concerned regularity for nonlinear elliptic equations.</article></div></section>
+<section id="teaching"><h2>Teaching</h2><div><article><small>2024–2026</small><h3>Teaching assistant</h3>Lectures and tutorials with Gaël Raoul in the French–Vietnamese Master’s Programme in Applied Mathematics (MFVMA).</article><article><small>2021–2023</small><h3>Mathematics teaching internships</h3>Experimental High School, Ho Chi Minh City University of Education (2021–2022) and Nguyen Chi Thanh High School (2022–2023), Vietnam.</article></div></section>
+<footer>Quang-Vinh Tran · Université Le Havre Normandie<a href="mailto:quang-vinh.tran@univ-lehavre.fr">quang-vinh.tran@univ-lehavre.fr</a></footer></html>
